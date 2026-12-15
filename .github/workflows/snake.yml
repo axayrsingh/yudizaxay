@@ -15,7 +15,7 @@ jobs:
       - name: Generate Snake SVG
         uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: yudizaxay
+          github_user_name: axayrsingh
           outputs: |
             dist/light.svg
             dist/dark.svg?palette=github-dark
